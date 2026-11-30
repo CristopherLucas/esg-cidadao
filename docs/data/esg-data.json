@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-11-23",
+  "geradoEm": "2026-11-30",
   "referenciaCvm": "FRE 2025",
   "empresas": [
     {
@@ -59,7 +59,7 @@
               "valor": 30.94,
               "unidade": "PERCENTUAL",
               "percentilSetor": 62,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -432,7 +432,7 @@
               "valor": 23.32,
               "unidade": "PERCENTUAL",
               "percentilSetor": 50,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -537,8 +537,8 @@
         },
         {
           "tipo": "SOCIAL",
-          "semaforo": "AMARELO",
-          "pontuacao": 64.5,
+          "semaforo": "VERDE",
+          "pontuacao": 67.0,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -546,7 +546,7 @@
               "valor": 50.0,
               "unidade": "PERCENTUAL",
               "percentilSetor": 90,
-              "medianaSetor": 11.11,
+              "medianaSetor": 12.7,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -556,8 +556,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 26.27,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 58,
-              "medianaSetor": 22.59,
+              "percentilSetor": 61,
+              "medianaSetor": 22.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -567,8 +567,8 @@
               "rotulo": "Queda da diversidade racial na liderança",
               "valor": 0.62,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 63,
-              "medianaSetor": 7.67,
+              "percentilSetor": 67,
+              "medianaSetor": 7.86,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -578,8 +578,8 @@
               "rotulo": "Empregados com deficiência",
               "valor": 3.22,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 47,
-              "medianaSetor": 3.22,
+              "percentilSetor": 50,
+              "medianaSetor": 3.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -589,15 +589,15 @@
         {
           "tipo": "GOVERNANCA",
           "semaforo": "VERDE",
-          "pontuacao": 67.7,
+          "pontuacao": 67.0,
           "indicadores": [
             {
               "id": "razao_remuneracao",
               "rotulo": "Diferença entre a maior e a menor remuneração da diretoria",
               "valor": 1.66,
               "unidade": "RAZAO",
-              "percentilSetor": 61,
-              "medianaSetor": 3.5,
+              "percentilSetor": 59,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -662,15 +662,15 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 59.8,
+          "pontuacao": 60.5,
           "indicadores": [
             {
               "id": "mulheres_conselho",
               "rotulo": "Mulheres no Conselho de Administração",
               "valor": 18.18,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 71,
-              "medianaSetor": 11.11,
+              "percentilSetor": 70,
+              "medianaSetor": 12.7,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -680,8 +680,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 22.59,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 47,
-              "medianaSetor": 22.59,
+              "percentilSetor": 50,
+              "medianaSetor": 22.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -691,8 +691,8 @@
               "rotulo": "Queda da diversidade racial na liderança",
               "valor": 8.06,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 42,
-              "medianaSetor": 7.67,
+              "percentilSetor": 44,
+              "medianaSetor": 7.86,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -702,8 +702,8 @@
               "rotulo": "Empregados com deficiência",
               "valor": 4.73,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 79,
-              "medianaSetor": 3.22,
+              "percentilSetor": 78,
+              "medianaSetor": 3.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -713,15 +713,15 @@
         {
           "tipo": "GOVERNANCA",
           "semaforo": "AMARELO",
-          "pontuacao": 45.8,
+          "pontuacao": 44.8,
           "indicadores": [
             {
               "id": "razao_remuneracao",
               "rotulo": "Diferença entre a maior e a menor remuneração da diretoria",
               "valor": 8.8,
               "unidade": "RAZAO",
-              "percentilSetor": 33,
-              "medianaSetor": 3.5,
+              "percentilSetor": 29,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -754,7 +754,7 @@
               "valor": 2.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 50,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -797,7 +797,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 34.5,
+          "pontuacao": 34.2,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -816,7 +816,7 @@
               "valor": 12.46,
               "unidade": "PERCENTUAL",
               "percentilSetor": 26,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -837,7 +837,7 @@
               "rotulo": "Empregados com deficiência",
               "valor": 0.45,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 23,
+              "percentilSetor": 22,
               "medianaSetor": 2.25,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
@@ -1380,7 +1380,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 61.8,
+          "pontuacao": 62.0,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -1398,8 +1398,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 22.42,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 48,
-              "medianaSetor": 23.75,
+              "percentilSetor": 49,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2031,7 +2031,7 @@
               "valor": 37.94,
               "unidade": "PERCENTUAL",
               "percentilSetor": 75,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2093,7 +2093,7 @@
               "valor": 1.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 68,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2230,7 +2230,7 @@
               "valor": 1.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 68,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2511,7 +2511,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 61.5,
+          "pontuacao": 61.8,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -2529,8 +2529,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 22.88,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 49,
-              "medianaSetor": 23.75,
+              "percentilSetor": 50,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2562,7 +2562,7 @@
         {
           "tipo": "GOVERNANCA",
           "semaforo": "AMARELO",
-          "pontuacao": 52.7,
+          "pontuacao": 53.0,
           "indicadores": [
             {
               "id": "razao_remuneracao",
@@ -2591,7 +2591,7 @@
               "rotulo": "Transações com partes relacionadas",
               "valor": 19.0,
               "unidade": "CONTAGEM",
-              "percentilSetor": 24,
+              "percentilSetor": 25,
               "medianaSetor": 7.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
@@ -2637,15 +2637,15 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 49.8,
+          "pontuacao": 49.5,
           "indicadores": [
             {
               "id": "mulheres_conselho",
               "rotulo": "Mulheres no Conselho de Administração",
               "valor": 15.38,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 67,
-              "medianaSetor": 11.11,
+              "percentilSetor": 65,
+              "medianaSetor": 12.7,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2655,8 +2655,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 19.04,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 37,
-              "medianaSetor": 22.59,
+              "percentilSetor": 39,
+              "medianaSetor": 22.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2666,8 +2666,8 @@
               "rotulo": "Queda da diversidade racial na liderança",
               "valor": 12.82,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 21,
-              "medianaSetor": 7.67,
+              "percentilSetor": 22,
+              "medianaSetor": 7.86,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2677,8 +2677,8 @@
               "rotulo": "Empregados com deficiência",
               "valor": 4.73,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 74,
-              "medianaSetor": 3.22,
+              "percentilSetor": 72,
+              "medianaSetor": 3.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2688,15 +2688,15 @@
         {
           "tipo": "GOVERNANCA",
           "semaforo": "AMARELO",
-          "pontuacao": 42.7,
+          "pontuacao": 41.0,
           "indicadores": [
             {
               "id": "razao_remuneracao",
               "rotulo": "Diferença entre a maior e a menor remuneração da diretoria",
               "valor": 24.94,
               "unidade": "RAZAO",
-              "percentilSetor": 17,
-              "medianaSetor": 3.5,
+              "percentilSetor": 12,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2761,7 +2761,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 62.8,
+          "pontuacao": 63.0,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -2779,8 +2779,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 26.88,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 54,
-              "medianaSetor": 23.75,
+              "percentilSetor": 55,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2842,7 +2842,7 @@
               "valor": 6.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 23,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2871,14 +2871,14 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "VERDE",
-          "pontuacao": 73.8,
+          "pontuacao": 74.8,
           "indicadores": [
             {
               "id": "mulheres_conselho",
               "rotulo": "Mulheres no Conselho de Administração",
               "valor": 28.57,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 82,
+              "percentilSetor": 81,
               "medianaSetor": 0.0,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
@@ -2889,8 +2889,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 33.17,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 50,
-              "medianaSetor": 32.41,
+              "percentilSetor": 52,
+              "medianaSetor": 31.65,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2900,8 +2900,8 @@
               "rotulo": "Queda da diversidade racial na liderança",
               "valor": 11.88,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 80,
-              "medianaSetor": 17.84,
+              "percentilSetor": 83,
+              "medianaSetor": 18.06,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2912,7 +2912,7 @@
               "valor": 4.41,
               "unidade": "PERCENTUAL",
               "percentilSetor": 83,
-              "medianaSetor": 2.14,
+              "medianaSetor": 2.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -2922,7 +2922,7 @@
         {
           "tipo": "GOVERNANCA",
           "semaforo": "AMARELO",
-          "pontuacao": 46.7,
+          "pontuacao": 47.0,
           "indicadores": [
             {
               "id": "razao_remuneracao",
@@ -2951,7 +2951,7 @@
               "rotulo": "Transações com partes relacionadas",
               "valor": 9.0,
               "unidade": "CONTAGEM",
-              "percentilSetor": 35,
+              "percentilSetor": 36,
               "medianaSetor": 6.0,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
@@ -3527,7 +3527,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 43.2,
+          "pontuacao": 44.0,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -3545,8 +3545,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 30.92,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 43,
-              "medianaSetor": 32.41,
+              "percentilSetor": 45,
+              "medianaSetor": 31.65,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -3556,8 +3556,8 @@
               "rotulo": "Queda da diversidade racial na liderança",
               "valor": 17.63,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 50,
-              "medianaSetor": 17.84,
+              "percentilSetor": 52,
+              "medianaSetor": 18.06,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -3567,8 +3567,8 @@
               "rotulo": "Empregados com deficiência",
               "valor": 4.14,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 80,
-              "medianaSetor": 2.14,
+              "percentilSetor": 79,
+              "medianaSetor": 2.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -3798,7 +3798,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 42.5,
+          "pontuacao": 42.8,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -3816,8 +3816,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 13.76,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 29,
-              "medianaSetor": 23.75,
+              "percentilSetor": 30,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -3890,7 +3890,7 @@
               "valor": 12.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 10,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -3942,7 +3942,7 @@
               "valor": 35.71,
               "unidade": "PERCENTUAL",
               "percentilSetor": 70,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -4015,7 +4015,7 @@
               "valor": 1.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 68,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -4180,14 +4180,14 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 62.5,
+          "pontuacao": 65.0,
           "indicadores": [
             {
               "id": "mulheres_conselho",
               "rotulo": "Mulheres no Conselho de Administração",
               "valor": 18.18,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 78,
+              "percentilSetor": 88,
               "medianaSetor": 0.0,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
@@ -4199,7 +4199,7 @@
               "valor": 23.63,
               "unidade": "PERCENTUAL",
               "percentilSetor": 50,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -4462,7 +4462,7 @@
               "valor": 21.46,
               "unidade": "PERCENTUAL",
               "percentilSetor": 46,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -4535,7 +4535,7 @@
               "valor": 5.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 29,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5068,15 +5068,15 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 41.8,
+          "pontuacao": 38.2,
           "indicadores": [
             {
               "id": "mulheres_conselho",
               "rotulo": "Mulheres no Conselho de Administração",
               "valor": 22.22,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 78,
-              "medianaSetor": 10.1,
+              "percentilSetor": 80,
+              "medianaSetor": 4.55,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5086,8 +5086,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 8.37,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 6,
-              "medianaSetor": 29.97,
+              "percentilSetor": 7,
+              "medianaSetor": 21.31,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5097,8 +5097,8 @@
               "rotulo": "Queda da diversidade racial na liderança",
               "valor": 9.63,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 59,
-              "medianaSetor": 18.67,
+              "percentilSetor": 53,
+              "medianaSetor": 12.01,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5108,8 +5108,8 @@
               "rotulo": "Empregados com deficiência",
               "valor": 1.46,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 24,
-              "medianaSetor": 2.45,
+              "percentilSetor": 13,
+              "medianaSetor": 2.87,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5119,15 +5119,15 @@
         {
           "tipo": "GOVERNANCA",
           "semaforo": "VERDE",
-          "pontuacao": 89.3,
+          "pontuacao": 90.7,
           "indicadores": [
             {
               "id": "razao_remuneracao",
               "rotulo": "Diferença entre a maior e a menor remuneração da diretoria",
               "valor": 1.0,
               "unidade": "RAZAO",
-              "percentilSetor": 93,
-              "medianaSetor": 2.01,
+              "percentilSetor": 92,
+              "medianaSetor": 1.92,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5148,8 +5148,8 @@
               "rotulo": "Transações com partes relacionadas",
               "valor": 4.0,
               "unidade": "CONTAGEM",
-              "percentilSetor": 75,
-              "medianaSetor": 9.0,
+              "percentilSetor": 80,
+              "medianaSetor": 10.0,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5200,7 +5200,7 @@
               "valor": 27.9,
               "unidade": "PERCENTUAL",
               "percentilSetor": 57,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5273,7 +5273,7 @@
               "valor": 2.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 50,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5316,7 +5316,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 44.8,
+          "pontuacao": 46.0,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -5324,7 +5324,7 @@
               "valor": 50.0,
               "unidade": "PERCENTUAL",
               "percentilSetor": 90,
-              "medianaSetor": 11.11,
+              "medianaSetor": 12.7,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5334,8 +5334,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 21.63,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 42,
-              "medianaSetor": 22.59,
+              "percentilSetor": 44,
+              "medianaSetor": 22.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5345,8 +5345,8 @@
               "rotulo": "Queda da diversidade racial na liderança",
               "valor": 15.88,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 5,
-              "medianaSetor": 7.67,
+              "percentilSetor": 6,
+              "medianaSetor": 7.86,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5356,8 +5356,8 @@
               "rotulo": "Empregados com deficiência",
               "valor": 3.0,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 42,
-              "medianaSetor": 3.22,
+              "percentilSetor": 44,
+              "medianaSetor": 3.11,
               "comparacaoSetorial": true,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5367,15 +5367,15 @@
         {
           "tipo": "GOVERNANCA",
           "semaforo": "AMARELO",
-          "pontuacao": 53.0,
+          "pontuacao": 51.7,
           "indicadores": [
             {
               "id": "razao_remuneracao",
               "rotulo": "Diferença entre a maior e a menor remuneração da diretoria",
               "valor": 9.99,
               "unidade": "RAZAO",
-              "percentilSetor": 22,
-              "medianaSetor": 3.5,
+              "percentilSetor": 18,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": true,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5430,7 +5430,7 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 55.2,
+          "pontuacao": 55.5,
           "indicadores": [
             {
               "id": "mulheres_conselho",
@@ -5448,8 +5448,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 25.19,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 52,
-              "medianaSetor": 23.75,
+              "percentilSetor": 53,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5647,7 +5647,7 @@
               "valor": 1.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 68,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5697,7 +5697,7 @@
               "valor": 32.43,
               "unidade": "PERCENTUAL",
               "percentilSetor": 65,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -5770,7 +5770,7 @@
               "valor": 13.0,
               "unidade": "CONTAGEM",
               "percentilSetor": 9,
-              "medianaSetor": 2.0,
+              "medianaSetor": 3.0,
               "comparacaoSetorial": false,
               "direcao": "MENOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -6066,7 +6066,7 @@
               "valor": 35.71,
               "unidade": "PERCENTUAL",
               "percentilSetor": 70,
-              "medianaSetor": 23.75,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
@@ -6296,14 +6296,14 @@
         {
           "tipo": "SOCIAL",
           "semaforo": "AMARELO",
-          "pontuacao": 40.0,
+          "pontuacao": 40.5,
           "indicadores": [
             {
               "id": "mulheres_conselho",
               "rotulo": "Mulheres no Conselho de Administração",
               "valor": 14.29,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 53,
+              "percentilSetor": 54,
               "medianaSetor": 11.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
@@ -6314,8 +6314,8 @@
               "rotulo": "Pessoas negras na liderança",
               "valor": 2.65,
               "unidade": "PERCENTUAL",
-              "percentilSetor": 10,
-              "medianaSetor": 23.75,
+              "percentilSetor": 11,
+              "medianaSetor": 23.11,
               "comparacaoSetorial": false,
               "direcao": "MAIOR_MELHOR",
               "fonte": "Formulário de Referência CVM, exercício 2025"
